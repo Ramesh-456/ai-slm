@@ -39,3 +39,18 @@ https://us05web.zoom.us/j/84293107479?pwd=mgYRic5YrwU4DPohY0QMeRynFJKcae.1
 
 
 https://deloitte.zoom.us/j/95867957122?pwd=ztuFuE4EbxUeb8Z5xZTNzFMkuaVwQx.1
+
+
+
+
+
+
+
+In my current project at BMW Financial Services Japan, I work as a Java Full Stack Developer. The application is a digital vehicle financing platform that allows customers to apply for loans and manage financing applications online.
+
+The frontend is built using Angular, TypeScript and RxJS, while the backend follows a Spring Boot microservices architecture. Requests pass through an API Gateway and are routed to domain-specific microservices such as Authentication, Loan Management, and Customer Services. Data is stored in PostgreSQL, and AWS Lambda functions are used for customer verification and workflow automation. The entire application is containerized using Docker and deployed on Kubernetes. AWS CloudWatch is used for monitoring and logging.
+
+My responsibilities include developing Angular UI components, building Spring Boot REST APIs, implementing authentication features including 2FA, integrating AWS services, fixing production issues, performing code reviews, and participating in Agile development activities.
+
+
+
