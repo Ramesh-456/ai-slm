@@ -54,3 +54,24 @@ My responsibilities include developing Angular UI components, building Spring Bo
 
 
 
+
+
+
+
+My previous project was Adviser Portal for Australian financial institutions such as AUSIEX and Grove Securities. It was a web-based trading and portfolio management platform used by advisors and investors for trading, market monitoring, and portfolio management.
+
+The frontend was developed using Angular, and the backend was built using Spring Boot microservices. We used PostgreSQL for database management and Redis Pub/Sub with WebSocket/STOMP for real-time notifications and market updates.
+
+My primary responsibilities included developing REST APIs, implementing JWT-based authentication and authorization using Spring Security, building Angular components, upgrading Angular applications from version 15 to 19, implementing WebSocket-based real-time notification systems, optimizing SQL queries, and supporting production issues. I also worked with Eureka Server, API Gateway, and centralized configuration management in our microservices ecosystem.
+
+
+
+
+
+
+
+
+
+
+
+
